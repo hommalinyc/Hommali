@@ -485,6 +485,50 @@ z-index: 1100;
   width: 100%;
 }
 
+/* =======================
+FAQs PAGE STYLE
+======================= */
+.faqs-p{
+line-height: 25px;
+font-family: "Cardo", serif;
+font-size: 15px;
+color:#5e1a15;
+text-align: left;  
+margin-left: 5%;
+margin-right: 5%;
+line-height: 25px;
+letter-spacing: 1.4px;
+}
+
+.faqs-box {
+background-color:#827b3f;
+border: .75px solid #5e1a15;
+box-sizing: border-box;
+position: fixed;
+display: flex;
+flex-direction: column;   /* stacks items vertically */
+align-items: center; 
+left: 45%;
+top: 40%;
+transform: translate(-50%, -50%);
+align-items: center;
+justify-content: center;
+z-index: 1000;
+opacity: 0;
+pointer-events: none;
+overflow: hidden;
+transition: opacity 0.3s ease;
+}
+
+  .faqs-box.active{
+    transform: translate(-50%, -50%);
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  .faqs-box.active *{
+  pointer-events: auto;
+  }
 
 /* =======================
 HAPPENINGS PAGE STYLE
